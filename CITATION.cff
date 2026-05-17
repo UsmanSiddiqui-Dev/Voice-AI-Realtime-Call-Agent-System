@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Voice AI Realtime Call Agent System"
+abstract: "A real-time voice AI system that bridges OpenAI's Realtime API with Twilio Voice over WebSocket to enable intelligent, low-latency voice conversations. Built for customer service automation, compliance monitoring, and AI-powered calling systems."
+authors:
+  - family-names: "Siddiqui"
+    given-names: "Usman"
+    affiliation: ""
+repository-code: "https://github.com/UsmanSiddiqui-Dev/voice-ai-realtime-call-agent-system"
+url: "https://github.com/UsmanSiddiqui-Dev/voice-ai-realtime-call-agent-system"
+license: MIT
+keywords:
+  - "artificial intelligence"
+  - "voice assistant"
+  - "openai realtime api"
+  - "twilio"
+  - "websockets"
+  - "fastapi"
+  - "voice automation"
+  - "call bot"
+  - "real-time audio streaming"
+version: "1.0.0"
+date-released: "2025-09-06"
